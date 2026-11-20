@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Packages - SOMADEVI ANGKOR RESORT & SPA</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="../css/style.css" />
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet" />
+    </head>
+    <body class="antialiased text-gray-800 bg-cream-light scroll-smooth">
+
+        <!-- ========== STICKY NAVBAR ========== -->
+        <header id="navbar"
+            class="fixed top-0 left-0 w-full z-50 bg-gradient-to-r from-rose-50/95 via-white/95 to-rose-50/95 backdrop-blur-sm shadow-lg transition-all duration-300 border-b border-rose-200/40">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16 lg:h-20">
+                    <!-- Logo Section -->
+                    <div class="flex items-center space-x-3 lg:space-x-4">
+                        <div
+                            class="h-12 w-12 lg:h-16 lg:w-16 rounded-xl bg-gradient-to-br from-rose-100 to-rose-50 shadow-md hover:shadow-xl transition-all duration-300 hover:scale-105 border-2 border-rose-200/30 flex-shrink-0 flex items-center justify-center p-1">
+                            <img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW1QAbAV73eC8xgnumX0Vm3XvCulIJNUXY4XoqlA8cWg&s=10"
+                                alt="Somadevi Angkor Logo"
+                                class="w-full h-full object-contain rounded-lg" />
+                        </div>
+                        <div class="flex items-baseline gap-1">
+                            <span
+                                class="heading-font text-xl lg:text-2xl font-bold text-rose-700 tracking-wide drop-shadow-sm hover:text-rose-600 transition-colors duration-300">SOMADEVI</span>
+                            <span
+                                class="heading-font text-xl lg:text-2xl font-bold text-yellow-600 tracking-wide drop-shadow-sm hover:text-yellow-500 transition-colors duration-300">ANGKOR</span>
+                        </div>
+                        <span
+                            class="hidden md:inline text-xs font-medium text-rose-600/80 bg-rose-50/20 px-3 py-1 rounded-full backdrop-blur-sm border border-rose-200/30">RESORT
+                            & SPA</span>
+                    </div>
+
+                    <!-- Desktop Navigation -->
+                    <nav
+                        class="hidden lg:flex items-center space-x-6 text-sm font-medium">
+                        <a href="home.html"
+                            class="nav-link text-rose-700 hover:text-yellow-600 transition-colors duration-300 font-semibold relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full active">Home</a>
+                        <a href="about.html"
+                            class="nav-link text-rose-700 hover:text-yellow-600 transition-colors duration-300 relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full">About</a>
+                        <a href="services.html"
+                            class="nav-link text-rose-700 hover:text-yellow-600 transition-colors duration-300 relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full">Services</a>
+                        <a href="packages.html"
+                            class="nav-link text-rose-700 hover:text-yellow-600 transition-colors duration-300 relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full">Packages</a>
+                        <a href="menu.html"
+                            class="nav-link text-rose-700 hover:text-yellow-600 transition-colors duration-300 relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full">Spa
+                            Menu</a>
+                        <a href="gallery.html"
+                            class="nav-link text-rose-700 hover:text-yellow-600 transition-colors duration-300 relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full">Gallery</a>
+                        <a href="testimonials.html"
+                            class="nav-link text-rose-700 hover:text-yellow-600 transition-colors duration-300 relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full">Testimonials</a>
+                        <a href="contact.html"
+                            class="nav-link text-rose-700 hover:text-yellow-600 transition-colors duration-300 relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-0.5 after:bg-yellow-500 after:transition-all after:duration-300 hover:after:w-full">Contact</a>
+                        <a href="booking.html"
+                            class="bg-gradient-to-r from-yellow-500 to-yellow-600 text-white px-6 py-2.5 rounded-full hover:from-yellow-600 hover:to-yellow-700 transition-all duration-300 btn-ripple shadow-lg shadow-yellow-500/30 font-semibold hover:scale-105 active:scale-95">Book
+                            Now</a>
+                    </nav>
+
+                    <!-- Mobile Controls -->
+                    <div class="flex items-center space-x-3 lg:hidden">
+                        <button id="theme-toggle"
+                            class="text-rose-700 hover:text-yellow-600 text-xl transition-colors duration-300"><i
+                                class="fas fa-moon"></i></button>
+                        <button id="menu-btn"
+                            class="text-rose-700 text-2xl focus:outline-none hover:text-yellow-600 transition-colors duration-300"><i
+                                class="fas fa-bars"></i></button>
+                    </div>
+
+                    <!-- Desktop Theme Toggle -->
+                    <button id="theme-toggle-desktop"
+                        class="hidden lg:block text-rose-700 hover:text-yellow-600 text-xl transition-colors duration-300"><i
+                            class="fas fa-moon"></i></button>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div id="mobile-menu"
+                    class="lg:hidden bg-gradient-to-b from-rose-50/98 to-white/98 backdrop-blur-sm border-t border-rose-200/30">
+                    <div
+                        class="flex flex-col space-y-2 py-4 text-base font-medium">
+                        <a href="home.html"
+                            class="nav-link px-3 py-2 rounded hover:bg-rose-100/70 text-rose-700 font-semibold hover:text-yellow-600 transition-colors duration-300">Home</a>
+                        <a href="about.html"
+                            class="nav-link px-3 py-2 rounded hover:bg-rose-100/70 text-rose-700 hover:text-yellow-600 transition-colors duration-300">About</a>
+                        <a href="services.html"
+                            class="nav-link px-3 py-2 rounded hover:bg-rose-100/70 text-rose-700 hover:text-yellow-600 transition-colors duration-300">Services</a>
+                        <a href="packages.html"
+                            class="nav-link px-3 py-2 rounded hover:bg-rose-100/70 text-rose-700 hover:text-yellow-600 transition-colors duration-300">Packages</a>
+                        <a href="menu.html"
+                            class="nav-link px-3 py-2 rounded hover:bg-rose-100/70 text-rose-700 hover:text-yellow-600 transition-colors duration-300">Spa
+                            Menu</a>
+                        <a href="gallery.html"
+                            class="nav-link px-3 py-2 rounded hover:bg-rose-100/70 text-rose-700 hover:text-yellow-600 transition-colors duration-300">Gallery</a>
+                        <a href="testimonials.html"
+                            class="nav-link px-3 py-2 rounded hover:bg-rose-100/70 text-rose-700 hover:text-yellow-600 transition-colors duration-300">Testimonials</a>
+                        <a href="contact.html"
+                            class="nav-link px-3 py-2 rounded hover:bg-rose-100/70 text-rose-700 hover:text-yellow-600 transition-colors duration-300">Contact</a>
+                        <a href="booking.html"
+                            class="bg-gradient-to-r from-yellow-500 to-yellow-600 text-white px-5 py-2.5 rounded-full text-center mx-3 hover:from-yellow-600 hover:to-yellow-700 transition-all duration-300 btn-ripple shadow-md font-semibold hover:scale-105 active:scale-95">Book
+                            Now</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ========== PACKAGES SECTION ========== -->
+        <section id="packages" class="py-20 bg-cream pt-32 lg:pt-36">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center">
+                    <span
+                        class="text-emerald font-semibold text-sm tracking-widest uppercase">Packages</span>
+                    <h2
+                        class="heading-font text-3xl sm:text-4xl font-bold mt-2 text-emerald">Luxury
+                        <span class="gold-text">Experiences</span></h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 mt-12">
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-luxury card-hover text-center border border-emerald/10">
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQojnz66h0Y-t5e2OyB2cF0ue37NSI5A__nAo_EbCckw&s=10"
+                            alt="Gold Relax"
+                            class="mx-auto w-25 h-20 object-cover rounded-full" />
+                        <h3 class="text-2xl font-bold mt-4">Gold Relax</h3>
+                        <p class="text-gray-500 text-sm mt-2">Body Massage ·
+                            Scrub · Facial</p>
+                        <p class="text-2xl font-bold text-emerald mt-4">$85</p>
+                        <p class="text-sm text-gray-400">120 min</p>
+                        <a href="booking.html"
+                            class="inline-block mt-4 bg-emerald text-white px-6 py-2 rounded-full hover:bg-emerald/80 transition btn-ripple">Book</a>
+                    </div>
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-luxury card-hover text-center border-2 border-gold/30">
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHYGkSA27lN7WkUoRrIvinGXuMrdPWYtsCUIAB9wI3xg&s=10"
+                            alt="Premium Royal"
+                            class="mx-auto w-40 h-20 object-cover rounded-full" />
+                        <h3 class="text-2xl font-bold mt-4">Premium Royal</h3>
+                        <p class="text-gray-500 text-sm mt-2">Massage · Facial ·
+                            Steam · Tea</p>
+                        <p class="text-2xl font-bold text-emerald mt-4">$120</p>
+                        <p class="text-sm text-gray-400">180 min</p>
+                        <a href="booking.html"
+                            class="inline-block mt-4 bg-emerald text-white px-6 py-2 rounded-full hover:bg-emerald/80 transition btn-ripple">Book</a>
+                    </div>
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-luxury card-hover text-center border border-emerald/10">
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnahYj2DvpURAjNZebES9yvEx7p9sETUBbGG6TmmFNpQ&s=10"
+                            alt="Couple's Escape"
+                            class="mx-auto w-40 h-20 object-cover rounded-full" />
+                        <h3 class="text-2xl font-bold mt-4">Couple's Escape</h3>
+                        <p class="text-gray-500 text-sm mt-2">Couple Massage ·
+                            Flower Bath</p>
+                        <p class="text-2xl font-bold text-emerald mt-4">$180</p>
+                        <p class="text-sm text-gray-400">120 min</p>
+                        <a href="booking.html"
+                            class="inline-block mt-4 bg-emerald text-white px-6 py-2 rounded-full hover:bg-emerald/80 transition btn-ripple">Book</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <!-- ========== FOOTER ========== -->
+        <footer
+            class="relative bg-gradient-to-br from-emerald-900 via-emerald-800 to-emerald-950 text-white py-16 overflow-hidden">
+            <div
+                class="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-full blur-3xl"></div>
+            <div
+                class="absolute bottom-0 left-0 w-96 h-96 bg-emerald-700/20 rounded-full blur-3xl"></div>
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-[url('data:image/svg+xml,%3Csvg width="60"
+                height="60" viewBox="0 0 60 60"
+                xmlns="http://www.w3.org/2000/svg" %3E%3Cg fill="none"
+                fill-rule="evenodd" %3E%3Cg fill="%23D4AF37" fill-opacity="0.05"
+                %3E%3Cpath
+                d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')]
+                opacity-20"></div>
+            <div
+                class="relative z-10 max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="flex items-center gap-4">
+                            <img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW1QAbAV73eC8xgnumX0Vm3XvCulIJNUXY4XoqlA8cWg&s=10"
+                                alt="Somadevi Angkor Logo"
+                                class="h-16 w-auto object-contain rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300" />
+                            <span
+                                class="heading-font text-xl font-bold text-white tracking-wider drop-shadow-lg hover:text-yellow-400 transition-colors duration-300">SOMADEVI</span>
+                        </div>
+                    </div>
+                    <p
+                        class="text-base text-white/70 leading-relaxed">Experience
+                        authentic Khmer wellness in a luxury sanctuary. Where
+                        ancient traditions meet modern relaxation.</p>
+                    <div class="flex space-x-3 mt-4">
+                        <!-- Facebook -->
+                        <a
+                            href="https://www.facebook.com/somadeviangkorhotel/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group inline-flex items-center justify-center
+                            w-12 h-12
+                            rounded-full
+                            bg-white/5
+                            hover:bg-[#1877F2]
+                            shadow-lg hover:shadow-[#1877F2]/30
+                            border border-white/10 hover:border-[#1877F2]
+                            transition-all duration-300 ease-out
+                            cursor-pointer
+                            hover:scale-110
+                            active:scale-95"
+                            aria-label="Facebook page of Somadevi Angkor Hotel">
+                            <i
+                                class="fab fa-facebook text-white/60 group-hover:text-white transition-all duration-300 text-xl">
+                            </i>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a
+                            href="https://www.instagram.com/somadeviangkorresort/?hl=en"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group inline-flex items-center justify-center
+                            w-12 h-12
+                            rounded-full
+                            bg-white/5
+                            hover:bg-gradient-to-br hover:from-[#F58529] hover:via-[#DD2A7B] hover:to-[#8134AF]
+                            shadow-lg hover:shadow-[#DD2A7B]/30
+                            border border-white/10 hover:border-[#DD2A7B]
+                            transition-all duration-300 ease-out
+                            cursor-pointer
+                            hover:scale-110
+                            active:scale-95"
+                            aria-label="Instagram page of Somadevi Angkor Hotel">
+                            <i
+                                class="fab fa-instagram text-white/60 group-hover:text-white transition-all duration-300 text-xl">
+                            </i>
+                        </a>
+
+                        <!-- TikTok -->
+                        <a
+                            href="https://www.tiktok.com/@hotel.somadevi.angkor"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group inline-flex items-center justify-center
+                            w-12 h-12
+                            rounded-full
+                            bg-white/5
+                            hover:bg-[#000000]
+                            shadow-lg hover:shadow-[#25F4EE]/40
+                            border border-white/10 hover:border-[#25F4EE]
+                            transition-all duration-300 ease-out
+                            cursor-pointer
+                            hover:scale-110
+                            active:scale-95
+                            relative
+                            overflow-hidden"
+                            aria-label="TikTok page of Somadevi Angkor Hotel">
+
+                            <!-- Glow effect on hover -->
+                            <span class="absolute inset-0 rounded-full
+                            opacity-0 group-hover:opacity-100
+                            transition-opacity duration-300
+                            bg-[#25F4EE]/10">
+                            </span>
+
+                            <!-- TikTok Logo -->
+                            <span
+                                class="relative z-10 flex items-center justify-center">
+                                <!-- White icon - visible normally -->
+                                <i
+                                    class="fab fa-tiktok text-white/60 text-xl transition-all duration-300 group-hover:opacity-0">
+                                </i>
+
+                                <!-- Cyan layer - shows on hover -->
+                                <i
+                                    class="fab fa-tiktok absolute text-[#25F4EE] text-xl transition-all duration-300 
+                                    opacity-0 group-hover:opacity-100 
+                                    translate-x-[-2px] translate-y-[1px]">
+                                </i>
+
+                                <!-- Pink layer - shows on hover -->
+                                <i
+                                    class="fab fa-tiktok absolute text-[#FE2C55] text-xl transition-all duration-300 
+                                    opacity-0 group-hover:opacity-100 
+                                    translate-x-[2px] translate-y-[-1px]">
+                                </i>
+                            </span>
+                        </a>
+
+                        <!-- Telegram -->
+                        <a
+                            href="https://t.me/SomadeviResortHotline"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group inline-flex items-center justify-center
+                            w-12 h-12
+                            rounded-full
+                            bg-white/5
+                            hover:bg-[#0088cc]
+                            shadow-lg hover:shadow-[#0088cc]/30
+                            border border-white/10 hover:border-[#0088cc]
+                            transition-all duration-300 ease-out
+                            cursor-pointer
+                            hover:scale-110
+                            active:scale-95"
+                            aria-label="Telegram page of Somadevi Angkor Hotel">
+                            <i
+                                class="fab fa-telegram text-white/60 group-hover:text-white transition-all duration-300 text-xl">
+                            </i>
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a
+                            href="https://wa.me/85512345678"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group inline-flex items-center justify-center
+                        w-12 h-12
+                        rounded-full
+                        bg-white/5
+                        hover:bg-[#25D366]
+                        shadow-lg hover:shadow-[#25D366]/30
+                        border border-white/10 hover:border-[#25D366]
+                        transition-all duration-300 ease-out
+                        cursor-pointer
+                        hover:scale-110
+                        active:scale-95"
+                            aria-label="WhatsApp page of Somadevi Angkor Hotel">
+                            <i
+                                class="fab fa-whatsapp text-white/60 group-hover:text-white transition-all duration-300 text-xl">
+                            </i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gold text-xl mb-4">Quick
+                        Links</h4>
+                    <ul class="text-sm space-y-2 text-white/70">
+                        <li><a href="home.html"
+                                class="hover:text-yellow-400 hover:translate-x-2 transition duration-300 flex items-center text-gray-300 text-base font-semibold">
+                                <i
+                                    class="fas fa-chevron-right text-gray-400 text-xs mr-2"></i>Home
+                            </a></li>
+                        <li><a href="about.html"
+                                class="hover:text-yellow-400 hover:translate-x-2 transition duration-300 flex items-center text-gray-300 text-base font-semibold">
+                                <i
+                                    class="fas fa-chevron-right text-gray-400 text-xs mr-2"></i>About
+                            </a></li>
+                        <li><a href="services.html"
+                                class="hover:text-yellow-400 hover:translate-x-2 transition duration-300 flex items-center text-gray-300 text-base font-semibold">
+                                <i
+                                    class="fas fa-chevron-right text-gray-400 text-xs mr-2"></i>Services
+                            </a></li>
+                        <li><a href="packages.html"
+                                class="hover:text-yellow-400 hover:translate-x-2 transition duration-300 flex items-center text-gray-300 text-base font-semibold">
+                                <i
+                                    class="fas fa-chevron-right text-gray-400 text-xs mr-2"></i>Packages
+                            </a></li>
+                        <li><a href="menu.html"
+                                class="hover:text-yellow-400 hover:translate-x-2 transition duration-300 flex items-center text-gray-300 text-base font-semibold">
+                                <i
+                                    class="fas fa-chevron-right text-gray-400 text-xs mr-2"></i>Spa
+                                Menu
+                            </a></li>
+                        <li><a href="gallery.html"
+                                class="hover:text-yellow-400 hover:translate-x-2 transition duration-300 flex items-center text-gray-300 text-base font-semibold">
+                                <i
+                                    class="fas fa-chevron-right text-gray-400 text-xs mr-2"></i>Gallery
+                            </a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gold text-xl mb-4">Spa
+                        Services</h4>
+                    <ul class="text-sm space-y-2 text-white/70">
+                        <li class="flex items-center text-base"><i
+                                class="fas fa-circle text-gold/40 text-[6px] mr-2"></i>Traditional
+                            Khmer</li>
+                        <li class="flex items-center text-base"><i
+                                class="fas fa-circle text-gold/40 text-[6px] mr-2"></i>Deep
+                            Tissue</li>
+                        <li class="flex items-center text-base"><i
+                                class="fas fa-circle text-gold/40 text-[6px] mr-2"></i>Aromatherapy</li>
+                        <li class="flex items-center text-base"><i
+                                class="fas fa-circle text-gold/40 text-[6px] mr-2"></i>Hot
+                            Stone</li>
+                        <li class="flex items-center text-base"><i
+                                class="fas fa-circle text-gold/40 text-[6px] mr-2"></i>Facial
+                            Treatments</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gold text-xl mb-4">Newsletter</h4>
+                    <p class="text-sm text-white/70 mb-3">Subscribe for
+                        exclusive offers and wellness tips.</p>
+                    <div
+                        class="flex bg-white/10 rounded-lg overflow-hidden backdrop-blur-sm border border-white/10">
+                        <input type="email" placeholder="Your Email"
+                            class="bg-transparent px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none flex-1" />
+                        <button
+                            class="bg-gold text-emerald px-4 py-2 hover:bg-gold/80 transition font-semibold"><i
+                                class="fas fa-arrow-right"></i></button>
+                    </div>
+                    <p class="text-[13px] text-white/40 mt-2">By subscribing you
+                        agree to our Privacy Policy.</p>
+                </div>
+            </div>
+            <div
+                class="relative z-10 max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-white/10">
+                <div
+                    class="flex flex-col md:flex-row justify-between items-center text-sm text-white/50">
+                    <p>&copy; 2026 SOMADEVI ANGKOR RESORT & SPA. All rights
+                        reserved.</p>
+                    <div class="flex space-x-4 mt-2 md:mt-0">
+                        <a href="#" class="hover:text-gold transition">Privacy
+                            Policy</a>
+                        <a href="#" class="hover:text-gold transition">Terms of
+                            Service</a>
+                        <a href="#"
+                            class="hover:text-gold transition">Bayon SPA</a>
+                    </div>
+                </div>
+            </div>
+            <button id="back-to-top"
+                class="fixed bottom-6 right-6 bg-gold text-emerald p-3 rounded-full shadow-lg hover:bg-gold/80 transition transform hover:scale-110 opacity-0 pointer-events-none">
+                <i class="fas fa-arrow-up"></i>
+            </button>
+        </footer>
+
+        <!-- ========== LIGHTBOX ========== -->
+        <div id="lightbox"
+            class="fixed inset-0 z-50 hidden items-center justify-center lightbox-overlay"
+            onclick="closeLightbox()">
+            <img id="lightbox-img" src alt="gallery"
+                class="max-h-[90vh] max-w-[90vw] rounded-xl shadow-2xl" />
+        </div>
+
+        <!-- ========== SUCCESS MODAL ========== -->
+        <div id="success-modal"
+            class="fixed inset-0 z-50 hidden items-center justify-center bg-black/40 backdrop-blur-sm">
+            <div
+                class="bg-white p-8 rounded-2xl max-w-sm mx-auto text-center animate-scale-up">
+                <div
+                    class="w-20 h-20 bg-emerald/10 rounded-full flex items-center justify-center mx-auto">
+                    <i class="fas fa-check-circle text-5xl text-emerald"></i>
+                </div>
+                <h3 class="text-2xl font-bold mt-4 text-emerald">Booking
+                    Confirmed!</h3>
+                <p class="text-gray-500 mt-2">Thank you for choosing SOMADEVI
+                    ANGKOR. We'll contact you shortly to confirm your
+                    appointment.</p>
+                <button onclick="closeSuccess()"
+                    class="mt-6 bg-gold text-emerald px-8 py-2 rounded-full hover:bg-gold/80 transition font-semibold">OK</button>
+            </div>
+        </div>
+
+        <script src="../js/script.js"></script>
+    </body>
+</html>
