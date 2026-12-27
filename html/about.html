@@ -4,6 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>About - SOMADEVI ANGKOR RESORT & SPA</title>
+        <meta name="description" content="Learn about the Somadevi Angkor Resort & Spa and its approach to Khmer wellness and relaxation." />
         <script src="https://cdn.tailwindcss.com"></script>
         <link rel="stylesheet" href="../css/style.css" />
         <link rel="stylesheet"
@@ -26,7 +27,7 @@
                             <img
                                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW1QAbAV73eC8xgnumX0Vm3XvCulIJNUXY4XoqlA8cWg&s=10"
                                 alt="Somadevi Angkor Logo"
-                                class="w-full h-full object-contain rounded-lg" />
+                                class="w-full h-full object-contain rounded-lg" decoding="async"/>
                         </div>
                         <div class="flex items-baseline gap-1">
                             <span
@@ -114,7 +115,7 @@
 <section id="about" class="py-20 bg-cream pt-32 lg:pt-36 dark:bg-[#2d2d44]">
     <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div class="img-zoom rounded-2xl shadow-2xl border-2 border-amber-400 dark:border-amber-400/60 hover:border-amber-500 dark:hover:border-amber-300 transition-all duration-300">
-            <img src="https://www.somadeviangkor.com/img/spa/1773218563_spa_DSC_0398-Edit-Edit.jpg" alt="Spa treatment" class="w-full h-96 object-cover rounded-2xl" />
+            <img src="https://www.somadeviangkor.com/img/spa/1773218563_spa_DSC_0398-Edit-Edit.jpg" alt="Spa treatment" class="w-full h-96 object-cover rounded-2xl" decoding="async"/>
         </div>
         <div class="fade-in">
             <span class="text-amber-600 dark:text-amber-400 font-semibold text-sm tracking-widest uppercase">About Spa</span>
@@ -168,7 +169,7 @@
                             <img
                                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW1QAbAV73eC8xgnumX0Vm3XvCulIJNUXY4XoqlA8cWg&s=10"
                                 alt="Somadevi Angkor Logo"
-                                class="h-16 w-auto object-contain rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300" />
+                                class="h-16 w-auto object-contain rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300" decoding="async"/>
                             <span
                                 class="heading-font text-xl font-bold text-white tracking-wider drop-shadow-lg hover:text-yellow-400 transition-colors duration-300">SOMADEVI</span>
                         </div>
@@ -379,16 +380,14 @@
                     <h4 class="font-bold text-gold text-xl mb-4">Newsletter</h4>
                     <p class="text-sm text-white/70 mb-3">Subscribe for
                         exclusive offers and wellness tips.</p>
-                    <div
-                        class="flex bg-white/10 rounded-lg overflow-hidden backdrop-blur-sm border border-white/10">
-                        <input type="email" placeholder="Your Email"
-                            class="bg-transparent px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none flex-1" />
-                        <button
-                            class="bg-gold text-emerald px-4 py-2 hover:bg-gold/80 transition font-semibold"><i
-                                class="fas fa-arrow-right"></i></button>
-                    </div>
-                    <p class="text-[13px] text-white/40 mt-2">By subscribing you
-                        agree to our Privacy Policy.</p>
+                    <form class="newsletter-form flex bg-white/10 rounded-lg overflow-hidden backdrop-blur-sm border border-white/10" aria-label="Request newsletter updates by email">
+                        <label for="newsletter-email" class="sr-only">Your email address</label>
+                        <input id="newsletter-email" name="email" type="email" autocomplete="email" required placeholder="Your Email"
+                            class="min-w-0 flex-1 bg-transparent px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none" />
+                        <button type="submit" aria-label="Open an email draft to request updates"
+                            class="bg-gold text-emerald px-4 py-2 hover:bg-gold/80 transition font-semibold"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                    </form>
+                    <p class="newsletter-note text-[13px] text-white/50 mt-2" aria-live="polite">Opens an email draft to spa@somadevi.com. This site does not store your address.</p>
                 </div>
             </div>
             <div
@@ -398,12 +397,11 @@
                     <p>&copy; 2026 SOMADEVI ANGKOR RESORT & SPA. All rights
                         reserved.</p>
                     <div class="flex space-x-4 mt-2 md:mt-0">
-                        <a href="#" class="hover:text-gold transition">Privacy
-                            Policy</a>
-                        <a href="#" class="hover:text-gold transition">Terms of
-                            Service</a>
-                        <a href="#"
-                            class="hover:text-gold transition">Bayon SPA</a>
+                        <span class="hover:text-gold transition">Privacy
+                            Policy</span>
+                        <span class="hover:text-gold transition">Terms of
+                            Service</span>
+                        <span class="text-white/50">Bayon SPA</span>
                     </div>
                 </div>
             </div>
@@ -416,7 +414,7 @@
         <!-- ========== LIGHTBOX ========== -->
         <div id="lightbox"
             class="fixed inset-0 z-50 hidden items-center justify-center lightbox-overlay"
-            onclick="closeLightbox()">
+            role="dialog" aria-modal="true" aria-label="Gallery image">
             <img id="lightbox-img" src alt="gallery"
                 class="max-h-[90vh] max-w-[90vw] rounded-xl shadow-2xl" />
         </div>
@@ -430,16 +428,16 @@
                     class="w-20 h-20 bg-emerald/10 rounded-full flex items-center justify-center mx-auto">
                     <i class="fas fa-check-circle text-5xl text-emerald"></i>
                 </div>
-                <h3 class="text-2xl font-bold mt-4 text-emerald">Booking
-                    Confirmed!</h3>
-                <p class="text-gray-500 mt-2">Thank you for choosing SOMADEVI
-                    ANGKOR. We'll contact you shortly to confirm your
-                    appointment.</p>
-                <button onclick="closeSuccess()"
+                <h3 class="text-2xl font-bold mt-4 text-emerald">Details
+                    validated</h3>
+                <p class="text-gray-500 mt-2">This preview does not send or
+                    save your request. Please contact the spa directly to
+                    request an appointment.</p>
+                <button id="close-success" type="button"
                     class="mt-6 bg-gold text-emerald px-8 py-2 rounded-full hover:bg-gold/80 transition font-semibold">OK</button>
             </div>
         </div>
 
-        <script src="../js/script.js"></script>
+        <script type="module" src="../js/main.js"></script>
     </body>
 </html>

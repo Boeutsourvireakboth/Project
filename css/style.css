@@ -1,40 +1,57 @@
 /* style.css - Custom styles for SOMADEVI ANGKOR RESORT & SPA */
 
+/* Design tokens */
+:root {
+  --color-emerald: #0f766e;
+  --color-emerald-fill: #0f766e;
+  --color-gold: #d4af37;
+  --color-cream: #f9f6f0;
+  --color-cream-light: #fdfcfa;
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Playfair Display", serif;
+  --radius-card: 1rem;
+  --shadow-luxury: 0 20px 40px -12px rgba(15, 118, 110, 0.15);
+}
+
+body {
+  font-family: var(--font-body);
+}
+
 /* Theme Colors */
 .gold-text {
-  color: #d4af37;
+  color: var(--color-gold);
 }
 .gold-border {
-  border-color: #d4af37;
+  border-color: var(--color-gold);
 }
 .bg-cream {
-  background-color: #f9f6f0;
+  background-color: var(--color-cream);
 }
 .bg-cream-light {
-  background-color: #fdfcfa;
+  background-color: var(--color-cream-light);
 }
 .bg-emerald {
-  background-color: #0f766e;
+  background-color: var(--color-emerald-fill);
 }
 .text-emerald {
-  color: #0f766e;
+  color: var(--color-emerald);
 }
 .heading-font {
-  font-family: "Playfair Display", serif;
+  font-family: var(--font-heading);
 }
 .bg-gold {
-  background-color: #d4af37;
+  background-color: var(--color-gold);
 }
 .text-gold {
-  color: #d4af37;
+  color: var(--color-gold);
 }
 .hover-gold:hover {
-  color: #d4af37;
+  color: var(--color-gold);
 }
 
 /* Shadows & Glassmorphism */
 .shadow-luxury {
-  box-shadow: 0 20px 40px -12px rgba(15, 118, 110, 0.15);
+  box-shadow: var(--shadow-luxury);
 }
 .glass {
   background: rgba(255, 255, 255, 0.75);
@@ -44,6 +61,7 @@
 
 /* Card & Image Hover Effects */
 .card-hover {
+  border-radius: var(--radius-card);
   transition: all 0.3s ease;
 }
 .card-hover:hover {
@@ -137,67 +155,211 @@
   animation: scale-up 0.3s ease-out;
 }
 
-/* ========== DARK MODE STYLES ========== */
-html.dark .bg-white {
-  background-color: #1a1a2e;
+/* ========== DARK THEME ========== */
+html.dark {
+  color-scheme: dark;
+  --color-emerald: #83cfb4;
+  --color-emerald-fill: #0f766e;
+  --color-gold: #e8cc78;
+  --color-cream: #182421;
+  --color-cream-light: #111a19;
+  --shadow-luxury: 0 18px 42px -24px rgba(0, 0, 0, 0.82);
+  --dark-page: #111a19;
+  --dark-surface: #182421;
+  --dark-surface-raised: #20312d;
+  --dark-surface-soft: #263a35;
+  --dark-border: #344b44;
+  --dark-text: #f1f3ef;
+  --dark-muted: #b7c5bf;
+  --dark-subtle: #91a39c;
+  --dark-rose: #f2b1b2;
+  --dark-emerald: #83cfb4;
+  --dark-gold: #e8cc78;
+  background-color: var(--dark-page);
+  color: var(--dark-text);
 }
-html.dark .bg-cream {
-  background-color: #16213e;
+
+html.dark body,
+html.dark .bg-cream-light,
+html.dark [class~="bg-gray-50"],
+html.dark [class~="bg-gray-50/50"] {
+  background-color: var(--dark-page);
+  color: var(--dark-text);
 }
-html.dark .bg-cream-light {
-  background-color: #1a1a2e;
+
+html.dark .bg-white,
+html.dark .bg-cream,
+html.dark [class~="bg-white/95"],
+html.dark [class~="bg-white/98"],
+html.dark [class~="bg-emerald-50"],
+html.dark [class~="bg-rose-50"],
+html.dark [class~="bg-gray-100"] {
+  background-color: var(--dark-surface);
 }
-html.dark .text-gray-600 {
-  color: #c4c4c4;
+
+html.dark [class~="bg-emerald-100"],
+html.dark [class~="bg-rose-100/70"],
+html.dark [class~="bg-gray-50/80"],
+html.dark [class~="bg-amber-500/10"],
+html.dark [class~="bg-blue-500/10"],
+html.dark [class~="bg-pink-500/10"],
+html.dark [class~="bg-purple-500/10"],
+html.dark [class~="bg-gold/5"],
+html.dark [class~="bg-gold/10"] {
+  background-color: var(--dark-surface-raised);
 }
-html.dark .text-gray-700 {
-  color: #d4d4d4;
+html.dark [class~="bg-rose-50/20"] {
+  background-color: rgba(242, 177, 178, 0.08);
 }
-html.dark .text-gray-500 {
-  color: #a0a0a0;
+
+html.dark [class~="bg-white/20"],
+html.dark [class~="bg-white/10"] {
+  background-color: rgba(255, 255, 255, 0.07);
 }
-html.dark .border-gray-200 {
-  border-color: #2d2d44;
+html.dark [class~="bg-white/5"] {
+  background-color: rgba(255, 255, 255, 0.04);
 }
-html.dark .bg-white\/95 {
-  background-color: rgba(26, 26, 46, 0.95);
+html.dark [class~="bg-emerald/10"] {
+  background-color: rgba(131, 207, 180, 0.12);
+}
+
+html.dark body,
+html.dark .text-gray-800,
+html.dark .text-gray-900,
+html.dark .text-emerald-900,
+html.dark .text-emerald-800 {
+  color: var(--dark-text);
+}
+html.dark .text-gray-700,
+html.dark .text-gray-600,
+html.dark .text-gray-500,
+html.dark .text-emerald-700,
+html.dark .text-emerald-600 {
+  color: var(--dark-muted);
+}
+html.dark .text-gray-400,
+html.dark .text-gray-300 {
+  color: var(--dark-subtle);
+}
+html.dark .text-neutral-800,
+html.dark .text-amber-700 {
+  color: var(--dark-muted);
+}
+html.dark .text-emerald,
+html.dark .text-emerald-500,
+html.dark .text-emerald-400 {
+  color: var(--dark-emerald);
+}
+html.dark .bg-gold.text-emerald {
+  color: #20312d;
+}
+html.dark .text-rose-700,
+html.dark .text-rose-600,
+html.dark [class~="text-rose-600/80"] {
+  color: var(--dark-rose);
+}
+html.dark .text-yellow-600,
+html.dark .text-yellow-500,
+html.dark .text-amber-600,
+html.dark .text-amber-500,
+html.dark .text-gold,
+html.dark .gold-text {
+  color: var(--dark-gold);
+}
+
+html.dark .border-gray-100,
+html.dark .border-gray-200,
+html.dark .border-emerald\/10,
+html.dark .border-rose-200\/30,
+html.dark [class~="border-white/10"] {
+  border-color: var(--dark-border);
+}
+html.dark .shadow-luxury,
+html.dark .shadow-md,
+html.dark .shadow-lg,
+html.dark .shadow-xl,
+html.dark .shadow-2xl {
+  box-shadow: 0 18px 42px -24px rgba(0, 0, 0, 0.82);
+}
+
+html.dark #navbar {
+  background: rgba(24, 36, 33, 0.96);
+  border-color: var(--dark-border);
 }
 html.dark #mobile-menu {
-  background-color: rgba(26, 26, 46, 0.95);
+  background: var(--dark-surface);
+  border-color: var(--dark-border);
 }
-html.dark .border-gray-100 {
-  border-color: #2d2d44;
+html.dark .nav-link.active {
+  color: var(--dark-gold);
 }
-html.dark .shadow-luxury {
-  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.5);
+html.dark [class~="hover:bg-rose-100/70"]:hover,
+html.dark [class~="hover:bg-white/10"]:hover {
+  background-color: var(--dark-surface-soft);
 }
+html.dark [class~="hover:text-yellow-600"]:hover,
+html.dark [class~="hover:text-yellow-500"]:hover,
+html.dark [class~="hover:text-amber-500"]:hover {
+  color: var(--dark-gold);
+}
+
 html.dark #booking-form input,
 html.dark #booking-form select,
-html.dark #booking-form textarea {
-  background-color: #2d2d44;
-  color: #e0e0e0;
+html.dark #booking-form textarea,
+html.dark #chat-window input {
+  color-scheme: dark;
+  background-color: var(--dark-surface-raised);
+  color: var(--dark-text);
+  border-color: var(--dark-border);
 }
 html.dark #booking-form input::placeholder,
-html.dark #booking-form textarea::placeholder {
-  color: #8888aa;
+html.dark #booking-form textarea::placeholder,
+html.dark #chat-window input::placeholder {
+  color: var(--dark-subtle);
 }
-html.dark .bg-white\/20 {
-  background-color: rgba(255, 255, 255, 0.08);
-}
-html.dark .bg-white\/10 {
-  background-color: rgba(255, 255, 255, 0.05);
-}
-html.dark .border-white\/10 {
-  border-color: rgba(255, 255, 255, 0.08);
-}
+html.dark #chat-window,
+html.dark #chat-window .bg-white,
 html.dark #success-modal .bg-white {
-  background-color: #1a1a2e;
+  background-color: var(--dark-surface);
+  color: var(--dark-text);
+  border-color: var(--dark-border);
 }
-html.dark #success-modal .text-gray-500 {
-  color: #b0b0b0;
+html.dark #chat-messages {
+  background-color: var(--dark-page);
 }
-html.dark .bg-emerald\/10 {
-  background-color: rgba(15, 118, 110, 0.2);
+html.dark #chat-messages .bg-white {
+  background-color: var(--dark-surface-raised);
+}
+html.dark #chat-window .bg-gray-50\/50,
+html.dark #chat-window [class~="bg-gray-50/80"] {
+  background-color: var(--dark-surface-raised);
+}
+html.dark .lightbox-overlay {
+  background: rgba(5, 12, 10, 0.92);
+}
+html.dark .focus\:border-emerald-500:focus,
+html.dark .focus\:ring-emerald-500:focus {
+  --tw-ring-color: rgba(131, 207, 180, 0.4);
+  border-color: var(--dark-emerald);
+}
+html.dark :focus-visible {
+  outline-color: var(--dark-gold);
+}
+
+:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* ===== SLIDESHOW: FASTER + ZOOM OUT (moved from inline style) ===== */
@@ -221,6 +383,26 @@ html.dark .bg-emerald\/10 {
 }
 .slide:not(.active) {
   z-index: 1;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  display: grid;
+  width: 4rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 9999px;
+  background: rgba(17, 26, 25, 0.75);
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1;
+}
+.lightbox-close:hover {
+  background: rgba(17, 26, 25, 0.95);
 }
 
 .dot-indicator {
@@ -262,6 +444,95 @@ html.dark .bg-emerald\/10 {
 
 .hero-gradient {
   background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 40%, rgba(0,0,0,0.2) 100%);
+}
+
+@media (max-width: 480px) {
+  #navbar .heading-font.text-xl {
+    font-size: clamp(0.85rem, 4.4vw, 1.1rem);
+  }
+
+  #chat-window {
+    right: 1rem;
+    width: calc(100vw - 2rem);
+    max-width: 24rem;
+  }
+
+  #booking-form {
+    padding: 1.25rem;
+  }
+}
+
+#menu-btn,
+#theme-toggle,
+#theme-toggle-desktop {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+}
+
+@media (min-width: 1280px) {
+  #navbar .max-w-7xl > .flex > .flex:first-child {
+    gap: 0.75rem;
+  }
+
+  #navbar .max-w-7xl > .flex > .flex:first-child > :not([hidden]) ~ :not([hidden]) {
+    margin-left: 0;
+  }
+
+  #navbar .max-w-7xl > .flex > .flex:first-child > div:first-child {
+    flex: 0 0 3.25rem;
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+
+  #navbar .heading-font {
+    white-space: nowrap;
+    font-size: clamp(1rem, 1.3vw, 1.25rem);
+  }
+
+  #navbar .hidden.md\:inline {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding-inline: 0.625rem;
+    line-height: 1.25;
+  }
+
+  #navbar nav {
+    flex: 0 0 auto;
+    gap: clamp(0.4rem, 0.8vw, 0.75rem);
+    font-size: 0.875rem;
+  }
+
+  #navbar nav > :not([hidden]) ~ :not([hidden]) {
+    margin-left: 0;
+  }
+
+  #navbar nav .nav-link,
+  #navbar nav a[href="booking.html"] {
+    white-space: nowrap;
+  }
+
+  #navbar nav a[href="booking.html"] {
+    flex: 0 0 auto;
+    padding-inline: 1rem;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #navbar nav {
+    display: none;
+  }
+
+  #navbar #mobile-menu {
+    display: block;
+  }
+
+  #navbar .max-w-7xl > .flex > [class~="lg:hidden"] {
+    display: flex;
+  }
+
+  #navbar #theme-toggle-desktop {
+    display: none;
+  }
 }
 
 /* Chat pulse animation (moved from inline) */

@@ -4,6 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Testimonials - SOMADEVI ANGKOR RESORT & SPA</title>
+        <meta name="description" content="Read guest feedback about spa treatments and experiences at Somadevi Angkor Resort & Spa." />
         <script src="https://cdn.tailwindcss.com"></script>
         <link rel="stylesheet" href="../css/style.css" />
         <link rel="stylesheet"
@@ -26,7 +27,7 @@
                             <img
                                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW1QAbAV73eC8xgnumX0Vm3XvCulIJNUXY4XoqlA8cWg&s=10"
                                 alt="Somadevi Angkor Logo"
-                                class="w-full h-full object-contain rounded-lg" />
+                                class="w-full h-full object-contain rounded-lg" decoding="async"/>
                         </div>
                         <div class="flex items-baseline gap-1">
                             <span
@@ -125,7 +126,8 @@
                             <div class="bg-white p-8 rounded-2xl shadow-md">
                                 <img
                                     src="https://randomuser.me/api/portraits/women/44.jpg"
-                                    class="w-16 h-16 rounded-full mx-auto object-cover" />
+                                    alt="Portrait of Emma W."
+                                    class="w-16 h-16 rounded-full mx-auto object-cover" decoding="async"/>
                                 <p class="font-bold mt-3">Emma W.</p>
                                 <p class="text-sm text-gray-400">🇬🇧 UK</p>
                                 <div
@@ -144,7 +146,8 @@
                             <div class="bg-white p-8 rounded-2xl shadow-md">
                                 <img
                                     src="https://randomuser.me/api/portraits/men/32.jpg"
-                                    class="w-16 h-16 rounded-full mx-auto object-cover" />
+                                    alt="Portrait of David K."
+                                    class="w-16 h-16 rounded-full mx-auto object-cover" decoding="async" loading="lazy"/>
                                 <p class="font-bold mt-3">David K.</p>
                                 <p class="text-sm text-gray-400">🇺🇸 USA</p>
                                 <div
@@ -163,7 +166,8 @@
                             <div class="bg-white p-8 rounded-2xl shadow-md">
                                 <img
                                     src="https://randomuser.me/api/portraits/women/68.jpg"
-                                    class="w-16 h-16 rounded-full mx-auto object-cover" />
+                                    alt="Portrait of Sophie L."
+                                    class="w-16 h-16 rounded-full mx-auto object-cover" decoding="async" loading="lazy"/>
                                 <p class="font-bold mt-3">Sophie L.</p>
                                 <p class="text-sm text-gray-400">🇫🇷 France</p>
                                 <div
@@ -182,7 +186,8 @@
                             <div class="bg-white p-8 rounded-2xl shadow-md">
                                 <img
                                     src="https://randomuser.me/api/portraits/men/45.jpg"
-                                    class="w-16 h-16 rounded-full mx-auto object-cover" />
+                                    alt="Portrait of Michael R."
+                                    class="w-16 h-16 rounded-full mx-auto object-cover" decoding="async" loading="lazy"/>
                                 <p class="font-bold mt-3">Michael R.</p>
                                 <p class="text-sm text-gray-400">🇦🇺
                                     Australia</p>
@@ -202,7 +207,8 @@
                             <div class="bg-white p-8 rounded-2xl shadow-md">
                                 <img
                                     src="https://randomuser.me/api/portraits/women/55.jpg"
-                                    class="w-16 h-16 rounded-full mx-auto object-cover" />
+                                    alt="Portrait of Yuki T."
+                                    class="w-16 h-16 rounded-full mx-auto object-cover" decoding="async" loading="lazy"/>
                                 <p class="font-bold mt-3">Yuki T.</p>
                                 <p class="text-sm text-gray-400">🇯🇵 Japan</p>
                                 <div
@@ -218,11 +224,11 @@
                             </div>
                         </div>
                     </div>
-                    <button id="prev-testimonial"
+                    <button id="prev-testimonial" aria-label="Previous testimonial"
                         class="absolute left-0 top-1/2 -translate-y-1/2 bg-white p-2 rounded-full shadow-lg hover:shadow-xl transition">
                         <i class="fas fa-chevron-left text-emerald"></i>
                     </button>
-                    <button id="next-testimonial"
+                    <button id="next-testimonial" aria-label="Next testimonial"
                         class="absolute right-0 top-1/2 -translate-y-1/2 bg-white p-2 rounded-full shadow-lg hover:shadow-xl transition">
                         <i class="fas fa-chevron-right text-emerald"></i>
                     </button>
@@ -253,7 +259,7 @@
                             <img
                                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW1QAbAV73eC8xgnumX0Vm3XvCulIJNUXY4XoqlA8cWg&s=10"
                                 alt="Somadevi Angkor Logo"
-                                class="h-16 w-auto object-contain rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300" />
+                                class="h-16 w-auto object-contain rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300" decoding="async"/>
                             <span
                                 class="heading-font text-xl font-bold text-white tracking-wider drop-shadow-lg hover:text-yellow-400 transition-colors duration-300">SOMADEVI</span>
                         </div>
@@ -464,16 +470,14 @@
                     <h4 class="font-bold text-gold text-xl mb-4">Newsletter</h4>
                     <p class="text-sm text-white/70 mb-3">Subscribe for
                         exclusive offers and wellness tips.</p>
-                    <div
-                        class="flex bg-white/10 rounded-lg overflow-hidden backdrop-blur-sm border border-white/10">
-                        <input type="email" placeholder="Your Email"
-                            class="bg-transparent px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none flex-1" />
-                        <button
-                            class="bg-gold text-emerald px-4 py-2 hover:bg-gold/80 transition font-semibold"><i
-                                class="fas fa-arrow-right"></i></button>
-                    </div>
-                    <p class="text-[13px] text-white/40 mt-2">By subscribing you
-                        agree to our Privacy Policy.</p>
+                    <form class="newsletter-form flex bg-white/10 rounded-lg overflow-hidden backdrop-blur-sm border border-white/10" aria-label="Request newsletter updates by email">
+                        <label for="newsletter-email" class="sr-only">Your email address</label>
+                        <input id="newsletter-email" name="email" type="email" autocomplete="email" required placeholder="Your Email"
+                            class="min-w-0 flex-1 bg-transparent px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none" />
+                        <button type="submit" aria-label="Open an email draft to request updates"
+                            class="bg-gold text-emerald px-4 py-2 hover:bg-gold/80 transition font-semibold"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                    </form>
+                    <p class="newsletter-note text-[13px] text-white/50 mt-2" aria-live="polite">Opens an email draft to spa@somadevi.com. This site does not store your address.</p>
                 </div>
             </div>
             <div
@@ -483,12 +487,11 @@
                     <p>&copy; 2026 SOMADEVI ANGKOR RESORT & SPA. All rights
                         reserved.</p>
                     <div class="flex space-x-4 mt-2 md:mt-0">
-                        <a href="#" class="hover:text-gold transition">Privacy
-                            Policy</a>
-                        <a href="#" class="hover:text-gold transition">Terms of
-                            Service</a>
-                        <a href="#"
-                            class="hover:text-gold transition">Bayon SPA</a>
+                        <span class="hover:text-gold transition">Privacy
+                            Policy</span>
+                        <span class="hover:text-gold transition">Terms of
+                            Service</span>
+                        <span class="text-white/50">Bayon SPA</span>
                     </div>
                 </div>
             </div>
@@ -501,7 +504,7 @@
         <!-- ========== LIGHTBOX ========== -->
         <div id="lightbox"
             class="fixed inset-0 z-50 hidden items-center justify-center lightbox-overlay"
-            onclick="closeLightbox()">
+            role="dialog" aria-modal="true" aria-label="Gallery image">
             <img id="lightbox-img" src alt="gallery"
                 class="max-h-[90vh] max-w-[90vw] rounded-xl shadow-2xl" />
         </div>
@@ -515,16 +518,16 @@
                     class="w-20 h-20 bg-emerald/10 rounded-full flex items-center justify-center mx-auto">
                     <i class="fas fa-check-circle text-5xl text-emerald"></i>
                 </div>
-                <h3 class="text-2xl font-bold mt-4 text-emerald">Booking
-                    Confirmed!</h3>
-                <p class="text-gray-500 mt-2">Thank you for choosing SOMADEVI
-                    ANGKOR. We'll contact you shortly to confirm your
-                    appointment.</p>
-                <button onclick="closeSuccess()"
+                <h3 class="text-2xl font-bold mt-4 text-emerald">Details
+                    validated</h3>
+                <p class="text-gray-500 mt-2">This preview does not send or
+                    save your request. Please contact the spa directly to
+                    request an appointment.</p>
+                <button id="close-success" type="button"
                     class="mt-6 bg-gold text-emerald px-8 py-2 rounded-full hover:bg-gold/80 transition font-semibold">OK</button>
             </div>
         </div>
 
-        <script src="../js/script.js"></script>
+        <script type="module" src="../js/main.js"></script>
     </body>
 </html>

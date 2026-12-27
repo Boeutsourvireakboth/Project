@@ -4,6 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Contact - SOMADEVI ANGKOR RESORT & SPA</title>
+        <meta name="description" content="Find the Somadevi Angkor Resort & Spa address, phone number, email, and contact links." />
         <script src="https://cdn.tailwindcss.com"></script>
         <link rel="stylesheet" href="../css/style.css" />
         <link rel="stylesheet"
@@ -26,7 +27,7 @@
                             <img
                                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW1QAbAV73eC8xgnumX0Vm3XvCulIJNUXY4XoqlA8cWg&s=10"
                                 alt="Somadevi Angkor Logo"
-                                class="w-full h-full object-contain rounded-lg" />
+                                class="w-full h-full object-contain rounded-lg" decoding="async"/>
                         </div>
                         <div class="flex items-baseline gap-1">
                             <span
@@ -121,10 +122,10 @@
                     <address class="not-italic mt-6 text-gray-600">
                         <i class="fas fa-map-pin text-emerald w-6"></i> Sivatha
                         Blvd, Siem Reap, Cambodia<br />
-                        <i class="fas fa-phone text-emerald w-6"></i> +855 63
-                        966 666<br />
+                        <i class="fas fa-phone text-emerald w-6" aria-hidden="true"></i>
+                        <a href="tel:+85563966666" class="hover:text-emerald transition-colors">+855 63 966 666</a><br />
                         <i class="fas fa-envelope text-emerald w-6"></i>
-                        spa@somadevi.com<br />
+                        <a href="mailto:spa@somadevi.com" class="hover:text-emerald transition-colors">spa@somadevi.com</a><br />
                         <i class="far fa-clock text-emerald w-6"></i> 8:00 AM –
                         10:00 PM
                     </address>
@@ -270,7 +271,8 @@
                 <div class="h-64 rounded-2xl overflow-hidden shadow-lg">
                     <iframe
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.842527317643!2d103.856985!3d13.363206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310a744c3fa20305%3A0x7f6a3e4a4e5c4b9c!2sSivatha%20Blvd%2C%20Siem%20Reap!5e0!3m2!1sen!2skh!4v1680000000000"
-                        width="100%" height="100%" style="border:0;"
+                        title="Map to Somadevi Angkor Resort & Spa"
+                        width="100%" height="100%" class="border-0"
                         allowfullscreen loading="lazy"></iframe>
                 </div>
             </div>
@@ -299,7 +301,7 @@
                             <img
                                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW1QAbAV73eC8xgnumX0Vm3XvCulIJNUXY4XoqlA8cWg&s=10"
                                 alt="Somadevi Angkor Logo"
-                                class="h-16 w-auto object-contain rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300" />
+                                class="h-16 w-auto object-contain rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300" decoding="async"/>
                             <span
                                 class="heading-font text-xl font-bold text-white tracking-wider drop-shadow-lg hover:text-yellow-400 transition-colors duration-300">SOMADEVI</span>
                         </div>
@@ -510,16 +512,14 @@
                     <h4 class="font-bold text-gold text-xl mb-4">Newsletter</h4>
                     <p class="text-sm text-white/70 mb-3">Subscribe for
                         exclusive offers and wellness tips.</p>
-                    <div
-                        class="flex bg-white/10 rounded-lg overflow-hidden backdrop-blur-sm border border-white/10">
-                        <input type="email" placeholder="Your Email"
-                            class="bg-transparent px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none flex-1" />
-                        <button
-                            class="bg-gold text-emerald px-4 py-2 hover:bg-gold/80 transition font-semibold"><i
-                                class="fas fa-arrow-right"></i></button>
-                    </div>
-                    <p class="text-[13px] text-white/40 mt-2">By subscribing you
-                        agree to our Privacy Policy.</p>
+                    <form class="newsletter-form flex bg-white/10 rounded-lg overflow-hidden backdrop-blur-sm border border-white/10" aria-label="Request newsletter updates by email">
+                        <label for="newsletter-email" class="sr-only">Your email address</label>
+                        <input id="newsletter-email" name="email" type="email" autocomplete="email" required placeholder="Your Email"
+                            class="min-w-0 flex-1 bg-transparent px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none" />
+                        <button type="submit" aria-label="Open an email draft to request updates"
+                            class="bg-gold text-emerald px-4 py-2 hover:bg-gold/80 transition font-semibold"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+                    </form>
+                    <p class="newsletter-note text-[13px] text-white/50 mt-2" aria-live="polite">Opens an email draft to spa@somadevi.com. This site does not store your address.</p>
                 </div>
             </div>
             <div
@@ -529,12 +529,11 @@
                     <p>&copy; 2026 SOMADEVI ANGKOR RESORT & SPA. All rights
                         reserved.</p>
                     <div class="flex space-x-4 mt-2 md:mt-0">
-                        <a href="#" class="hover:text-gold transition">Privacy
-                            Policy</a>
-                        <a href="#" class="hover:text-gold transition">Terms of
-                            Service</a>
-                        <a href="#"
-                            class="hover:text-gold transition">Bayon SPA</a>
+                        <span class="hover:text-gold transition">Privacy
+                            Policy</span>
+                        <span class="hover:text-gold transition">Terms of
+                            Service</span>
+                        <span class="text-white/50">Bayon SPA</span>
                     </div>
                 </div>
             </div>
@@ -544,6 +543,6 @@
             </button>
         </footer>
 
-        <script src="../js/script.js"></script>
+        <script type="module" src="../js/main.js"></script>
     </body>
 </html>
